@@ -1,0 +1,10 @@
+view
+text
+status bar -> show status bar
+- style
+
+stylesheet
+button
+textInput
+scroll
+flatList
